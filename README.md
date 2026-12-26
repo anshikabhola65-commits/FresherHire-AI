@@ -64,5 +64,6 @@ The current version uses keyword matching and predefined rules. It does not yet 
 ## 👩‍💻 Project Status
 
 Version 5.0 — Portfolio prototype
+https://fresherhire-ai-bky6on7znev9cwehdkz7nz.streamlit.app/
 
 Built with Python and Streamlit.
